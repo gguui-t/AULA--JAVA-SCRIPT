@@ -1,0 +1,74 @@
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: rgb(80, 5, 167);
+    color: greenyellow;
+}
+
+.container {
+    text-align: center;
+    background-color: black;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 80px;
+    width: 90%;
+    max-width: 600px;
+    border: 2px solid greenyellow;
+}
+
+p {
+    color: greenyellow;
+    font-size: 1.2em;
+}
+
+button {
+    background-color: slateblue;
+    color: greenyellow;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+    margin: 10px;
+
+}
+
+button:hover {
+    background-color: blueviolet;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+ul li {
+    background-color: blueviolet ;
+    color:black;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px lawngreen;
+}
+
+/* Estilo para campo de entrada*/
+
+input [type="text"]{
+  padding: 10px;
+  width: 80%;
+  max-width: 500px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  border: 2px solid rgb(227, 25, 245);
+  border-radius: 5px;
+  font-size: 1em;
+  box-shadow: inset 0 2px 4px black ;
+  outline: none;
+  transition: border-color 0.4s ease ;
+}
